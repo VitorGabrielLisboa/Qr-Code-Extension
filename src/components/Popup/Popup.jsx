@@ -78,7 +78,7 @@ export const Popup = () => {
             </div>
           ))}
         </div>
-        {items.length > 0 && <p>Total de linhas: {items.length}</p>}
+        {/* {items.length > 0 && <p className={styles.linesCount}>Total de linhas: {items.length}</p>} */}
       </div>
 
       {items.length > 0 && (
