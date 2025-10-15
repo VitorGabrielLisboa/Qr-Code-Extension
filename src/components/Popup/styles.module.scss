@@ -15,6 +15,52 @@
     font-size: 1.5rem;
     margin: 0;
   }
+
+  .inputList {
+    position: relative;
+    textarea {
+      resize: none;
+      border: none;
+      outline: none;
+      background: none;
+      height: 1rem;
+      color: #ececec;
+    }
+    border: 2px solid #49454f;
+    background: #2a2930;
+    border-radius: 0.25rem;
+    padding: 0.5rem 0.25rem;
+    transition: all 0.5s ease;
+    margin: 0.75rem 0;
+    color: #fff;
+    height: 100%;
+    max-height: 50px;
+    overflow-y: auto;
+
+    .itemRow {
+      margin-bottom: 2px;
+      display: flex;
+      align-items: left;
+      justify-content: center;
+      gap: 5px;
+      border: 2px solid #678edb;
+      background: #4c4d6d;
+      padding: 1px 3px;
+      border-radius: 0.25rem;
+      width: fit-content;
+
+      .deleteIcon {
+        cursor: pointer;
+        margin-right: 2.5px;
+      }
+    }
+    .linesCount {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+    }
+  }
+
   input {
     width: 180px;
     outline: none;
@@ -28,7 +74,7 @@
 
     &:hover,
     &:focus {
-      border: 2px solid #678edb;
+      border: 2px solid red;
 
       &::placeholder {
         color: #678edb;

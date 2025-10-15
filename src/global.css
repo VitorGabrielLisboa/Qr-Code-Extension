@@ -2,3 +2,18 @@ html,
 body {
   background: #1f1f23;
 }
+
+::-webkit-scrollbar {
+  background: #2a2930;
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #49454f;
+  border-radius: 0.1rem;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #49454f;
+  cursor: pointer;
+}
